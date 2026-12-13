@@ -22,6 +22,20 @@ int main() {
        
         input[strcspn(input, "\n")] = 0;
 
+
+
+        output :
+        ./myshell
+ls
+mini_shell.c
+myshell
+race
+race_condition.c
+pwd
+/home/maedeh/os_test
+echo hello
+hello
+exit
       
         if (strcmp(input, "exit") == 0) {
             break;
